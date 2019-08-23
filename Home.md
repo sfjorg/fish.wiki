@@ -19,5 +19,29 @@ yyy和zzz：数字1和2， 长度小于10。 可能有小数，小数点后数�
 示例 2:
 输入：64 1@cn.1
 输出：
+```
+```java
+public class Main {
+
+    private static final boolean DEBUG = false;
+
+    private void printLog(String log) {
+        if (DEBUG) {
+            System.out.println(log);
+        }
+    }
+
+    String add(int multiary, String first, String second) {
+        printLog(first + " + "  + second + " for " + multiary);
+        return "";
+    }
+
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        int multiary = scanner.nextInt();
+        String numberFirst = scanner.next();
+        String numberSecond = scanner.next();
+        System.out.println(new Main().add(multiary, numberFirst, numberSecond));
+    }
 
 ```
