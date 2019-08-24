@@ -5,7 +5,7 @@ Welcome to the fish wiki!
 输入格式：
 xxx yyy zzz
 xxx: 十进制数字，表示后面2个数字是多少进制
-yyy和zzz：数字1和2， 长度小于10。 可能有小数，小数点后数字最多5位。
+yyy和zzz：数字1和2， 可能有小数，单个数字长度小于等于20。
 
 输出结果：
 1）无需考虑输入格式错误，比如字符不在对应进制中。
@@ -17,31 +17,14 @@ yyy和zzz：数字1和2， 长度小于10。 可能有小数，小数点后数�
 输出：579.5
 
 示例 2:
-输入：64 1@cn.1
-输出：
-```
-```java
-public class Main {
+输入：2 .111 1.001
+输出：10
 
-    private static final boolean DEBUG = false;
+示例 3:
+输入：8 7.0 1.0
+输出：10
 
-    private void printLog(String log) {
-        if (DEBUG) {
-            System.out.println(log);
-        }
-    }
-
-    String add(int multiary, String first, String second) {
-        printLog(first + " + "  + second + " for " + multiary);
-        return "";
-    }
-
-    public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
-        int multiary = scanner.nextInt();
-        String numberFirst = scanner.next();
-        String numberSecond = scanner.next();
-        System.out.println(new Main().add(multiary, numberFirst, numberSecond));
-    }
-
+示例 4:
+输入：64 HMS@huawei.com #isNumber.1#
+输出：IL9s3nLWHX.emm
 ```
